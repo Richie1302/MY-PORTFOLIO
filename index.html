@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ogundiran Caleb Ayodeji | Cybersecurity Analyst & Developer</title>
+    <meta name="description"
+        content="Ogundiran Caleb Ayodeji — Cybersecurity Analyst & Founding Developer. Building secure, AI-powered products from the ground up." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ========== SPLASH SCREEN ========== -->
+    <div id="splash-screen">
+        <div class="splash-terminal">
+            <div class="terminal-header">
+                <span class="t-dot red"></span>
+                <span class="t-dot yellow"></span>
+                <span class="t-dot green"></span>
+                <span class="t-title">bash — caleb@portfolio:~$</span>
+            </div>
+            <div class="terminal-body" id="splash-terminal-body">
+                <!-- Lines will be injected by JS -->
+            </div>
+            <div class="splash-footer" id="splash-footer" style="display: none;">
+                <button class="btn-enter" id="enter-btn">ENTER PORTFOLIO</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-content" style="opacity: 0; pointer-events: none;">
+
+        <!-- ========== NAVBAR ========== -->
+        <nav id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="nav-logo"><span class="accent">&gt;</span> caleb_ogundiran</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#what-i-do">What I Do</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- ========== HERO ========== -->
+        <section id="home" class="hero">
+            <canvas id="particle-canvas"></canvas>
+            <div class="hero-content">
+                <div class="hero-text" id="hero-text">
+                    <p class="hero-greeting">Hi, I'm</p>
+                    <h1 class="hero-name">OGUNDIRAN <span class="accent">CALEB AYODEJI</span></h1>
+                    <h2 class="hero-title">Cybersecurity Analyst <span class="divider">&</span> Founding Developer</h2>
+                    <p class="hero-tagline">"I build backend systems, work with AI-generated code, and ship products
+                        from
+                        the ground up."</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                        <a href="Caleb_Ogundiran_CV.docx" class="btn btn-outline" id="download-cv" download>Download
+                            CV</a>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p>Scroll to explore</p>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT ========== -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">About <span class="accent">Me</span></h2>
+                <div class="about-grid">
+                    <div class="about-avatar">
+                        <div class="avatar-ring">
+                            <div class="avatar-inner">
+                                <img src="caleb.jpg" alt="Caleb Ogundiran" class="about-img">
+                            </div>
+                        </div>
+                        <div class="about-badges">
+                            <span class="badge">🎓 Caleb University</span>
+                            <span class="badge">🔐 Cybersecurity</span>
+                            <span class="badge">⚡ Full-Stack Dev</span>
+                        </div>
+                    </div>
+                    <div class="about-text">
+                        <p>I'm a Cybersecurity student and full-stack developer studying at <strong>Caleb
+                                University</strong>, with hands-on experience at <strong>Momas Electricity Metering
+                                Manufacturing Company</strong>. I build AI-powered products from scratch — from
+                            architecture
+                            and databases to user flows and deployment.</p>
+                        <p>Currently developing <strong>AcademiQ</strong>, a full-stack AI academic platform for
+                            university
+                            students across Africa.</p>
+                        <p>I know how to use AI tools to move fast — and go in afterward to clean, structure, and make
+                            the
+                            code production-ready. I understand databases, APIs, and system logic, and I collaborate
+                            well
+                            across technical and product teams.</p>
+                        <p>I'm detail-oriented, analytical, and passionate about building things that actually work.</p>
+
+                        <div class="social-links-about">
+                            <a href="https://www.linkedin.com/in/caleb-ogundiran-aa8b95270" target="_blank"
+                                class="social-icon-btn" title="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z">
+                                    </path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                            <div class="social-icon-btn disabled" title="GitHub (Coming Soon)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+                                    </path>
+                                </svg>
+                            </div>
+                            <div class="social-icon-btn disabled" title="YouTube (Coming Soon)">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path
+                                        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
+                                    </path>
+                                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== WHAT I DO ========== -->
+        <section id="what-i-do" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">What I <span class="accent">Do</span></h2>
+                <p class="section-subtitle">Exactly what you need from a founding-level developer.</p>
+                <div class="wid-grid">
+                    <div class="wid-card">
+                        <div class="wid-icon">⚙️</div>
+                        <h3>Backend Systems</h3>
+                        <p>Build and manage backend systems — from database schemas to REST APIs and server-side logic
+                            that
+                            scales.</p>
+                    </div>
+                    <div class="wid-card">
+                        <div class="wid-icon">🤖</div>
+                        <h3>AI-Generated Code</h3>
+                        <p>Work with AI-generated code and refine it — leveraging LLMs to move fast, then cleaning and
+                            structuring for production.</p>
+                    </div>
+                    <div class="wid-card">
+                        <div class="wid-icon">🔐</div>
+                        <h3>Stability & Security</h3>
+                        <p>Ensure platforms are stable, secure, and scalable — grounded in cybersecurity fundamentals
+                            and
+                            quality assurance practice.</p>
+                    </div>
+                    <div class="wid-card">
+                        <div class="wid-icon">🔗</div>
+                        <h3>Design → Product</h3>
+                        <p>Connect UI/UX designs to working product features — bridging the gap between what it looks
+                            like
+                            and how it actually runs.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS ========== -->
+        <section id="skills" class="section">
+            <div class="container">
+                <h2 class="section-title">Skills &amp; <span class="accent">Stack</span></h2>
+                <div class="skills-grid">
+                    <div class="skills-col">
+                        <h3 class="skills-cat"><span class="accent">//</span> Technical Stack</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">Supabase</span>
+                            <span class="skill-tag">Anthropic Claude API</span>
+                            <span class="skill-tag">Paystack</span>
+                            <span class="skill-tag">Stripe</span>
+                            <span class="skill-tag">REST APIs</span>
+                        </div>
+                    </div>
+                    <div class="skills-col">
+                        <h3 class="skills-cat"><span class="accent">//</span> Core Skills</h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag soft">Cybersecurity Fundamentals</span>
+                            <span class="skill-tag soft">Network Troubleshooting</span>
+                            <span class="skill-tag soft">Quality Assurance</span>
+                            <span class="skill-tag soft">Technical Documentation</span>
+                            <span class="skill-tag soft">Research &amp; Analysis</span>
+                            <span class="skill-tag soft">Problem Solving</span>
+                            <span class="skill-tag soft">Workflow Optimization</span>
+                            <span class="skill-tag soft">Microsoft Office Suite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS ========== -->
+        <section id="projects" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Featured <span class="accent">Projects</span></h2>
+                <div class="projects-grid-main">
+                    <!-- Project 1: AcademiQ -->
+                    <div class="project-card featured">
+                        <div class="project-header">
+                            <div class="project-status">
+                                <span class="pulse-dot"></span> In Development
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link-btn disabled">Coming Soon</span>
+                            </div>
+                        </div>
+                        <h3 class="project-title">AcademiQ</h3>
+                        <p class="project-desc">An AI-powered academic assistant platform built for university students
+                            across Africa. Features include AI tutoring, document summarization, and research support.
+                        </p>
+                        <div class="project-tags">
+                            <span class="p-tag">React</span>
+                            <span class="p-tag">Node.js</span>
+                            <span class="p-tag">Supabase</span>
+                            <span class="p-tag highlight">AI/ML</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: AO2025 -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-status">
+                                <span class="pulse-dot" style="background: #00d4ff;"></span> Functional Beta
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link-btn disabled">Private Repo</span>
+                            </div>
+                        </div>
+                        <h3 class="project-title">AO2025</h3>
+                        <p class="project-desc">A collaborative task management system with real-time sync, group
+                            workspaces, and secure Google Auth. Redefining productive teamwork.</p>
+                        <div class="project-tags">
+                            <span class="p-tag">JavaScript</span>
+                            <span class="p-tag">Supabase</span>
+                            <span class="p-tag">Realtime</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: DACOG PRINTS -->
+                    <div class="project-card">
+                        <div class="project-header">
+                            <div class="project-status">
+                                <span class="pulse-dot" style="background: #8eadc0;"></span> Finished Product
+                            </div>
+                            <div class="project-links">
+                                <span class="project-link-btn disabled">Archive</span>
+                            </div>
+                        </div>
+                        <h3 class="project-title">DACOG PRINTS</h3>
+                        <p class="project-desc">A professional banding and graphic design landing page for an
+                            established design firm. Focus on clean layout and service visibility.</p>
+                        <div class="project-tags">
+                            <span class="p-tag">HTML</span>
+                            <span class="p-tag">CSS</span>
+                            <span class="p-tag">Graphic Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EXPERIENCE ========== -->
+        <section id="experience" class="section">
+            <div class="container">
+                <h2 class="section-title">Work <span class="accent">Experience</span></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-meta">
+                                <span class="timeline-date">May 2025 – Present</span>
+                                <span class="timeline-location">📍 Ibafo, Ogun State, Nigeria</span>
+                            </div>
+                            <h3 class="timeline-role">Intern</h3>
+                            <h4 class="timeline-company">Momas Electricity Metering Manufacturing Company Limited</h4>
+                            <ul class="timeline-list">
+                                <li>Assisted in assembling electricity meters for quality assurance</li>
+                                <li>Conducted inspections of raw materials and finished products for compliance</li>
+                                <li>Collaborated with engineers to troubleshoot minor equipment issues</li>
+                                <li>Monitored operations and reviewed records to understand company performance</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION ========== -->
+        <section id="education" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title"><span class="accent">Education</span></h2>
+                <div class="edu-card">
+                    <div class="edu-icon">🎓</div>
+                    <div class="edu-details">
+                        <h3 class="edu-degree">Associate of Science — Cyber Security</h3>
+                        <h4 class="edu-institution">Caleb University</h4>
+                        <p class="edu-location">📍 Imota-Itoikin, Ikorodu, Lagos, Nigeria</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT ========== -->
+        <section id="contact" class="section">
+            <div class="container">
+                <h2 class="section-title">Get In <span class="accent">Touch</span></h2>
+                <p class="section-subtitle">Open to roles, collaborations, and conversations about products worth
+                    building.
+                </p>
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <div>
+                                <p class="contact-label">Email</p>
+                                <a href="mailto:scholardiran1302@gmail.com"
+                                    class="contact-value">scholardiran1302@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📞</span>
+                            <div>
+                                <p class="contact-label">Phone</p>
+                                <a href="tel:09059656762" class="contact-value">09059656762</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <span class="contact-icon">📍</span>
+                            <div>
+                                <p class="contact-label">Location</p>
+                                <p class="contact-value">Ibafo, Ogun State, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contact-form" action="https://formspree.io/f/xreyqaav" method="POST">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="_replyto" placeholder="your@email.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What's this about?" />
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Your message..."
+                                required></textarea>
+                        </div>
+                        <!-- Hidden Honeypot to prevent spam -->
+                        <input type="text" name="_gotcha" style="display:none" />
+
+                        <button type="submit" class="btn btn-primary btn-full" id="send-btn">Send Message</button>
+                        <div id="form-feedback" class="form-feedback"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== FOOTER ========== -->
+        <footer class="footer">
+            <div class="container">
+                <p class="footer-text">Designed &amp; built by <span class="accent">Caleb Ogundiran</span></p>
+                <p class="footer-mono">&gt; Built with purpose. Shipped with pride.</p>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>
